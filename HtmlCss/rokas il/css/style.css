@@ -1,0 +1,98 @@
+
+.sedan{
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: 1px solid hsl(31, 77%, 52%);
+    background-color: hsl(31, 77%, 52%);
+    height: 300px;
+    width: 200px;
+}
+.suv{
+    border: 1px solid hsl(184, 100%, 22%);
+    background-color: hsl(184, 100%, 22%);
+    height: 300px;
+    width: 200px;
+}
+.luxury{
+    border: 1px solid hsl(179, 100%, 13%);
+    background-color: hsl(179, 100%, 13%);
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    height: 300px;
+    width: 200px;
+}
+p{
+    font-family: "Lexend Deca", sans-serif;
+    font-size: 15px;
+    color: hsla(0, 0%, 100%, 0.75);
+}
+h2{
+   font-weight: 700;
+    font-size: 15px;
+    color: hsl(0, 0%, 95%);
+    font-family: "Big Shoulders Display", sans-serif;
+} 
+p{
+    font-weight: 400;
+    font-size: 15px;
+    color: hsla(0, 0%, 100%, 0.75);
+}
+div{
+    padding: 15px;
+    float: left;
+    width: 20%;
+}
+.a{
+    
+    height: 50px;
+    width: 125px;
+    border-radius: 25px;
+    border: 1px solid white;
+    color: hsl(31, 77%, 52%);
+    background-color: white;
+}
+.b{
+    
+    height: 50px;
+    width: 125px;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 25px;
+    color: hsl(184, 100%, 22%);
+}
+.c{
+    
+    height: 50px;
+    width: 125px;
+    border: 1px solid white;
+    border-radius: 25px;
+    color: hsl(179, 100%, 13%);;
+    background-color: white;
+}
+.a:hover{
+    
+    height: 50px;
+    width: 125px;
+    border-radius: 25px;
+    border: 1px solid white;
+    color: white;
+    background-color: hsl(31, 77%, 52%);
+}
+.b:hover{
+    
+    height: 50px;
+    width: 125px;
+    border: 1px solid white;
+    border-radius: 25px;
+    color: white;
+    background-color: hsl(184, 100%, 22%);
+}
+.c:hover{
+    
+    height: 50px;
+    width: 125px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 25px;
+    background-color: hsl(179, 100%, 13%);
+}

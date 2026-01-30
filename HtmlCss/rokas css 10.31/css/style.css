@@ -1,0 +1,39 @@
+body{
+    margin-top: 200px;
+    background-image: url("../img/download.webp");
+    background-size: cover;
+}
+.main-box{
+   border-radius: 32px 32px 32px 32px;
+    margin: auto;
+    width: 700px;
+    background-color: white;
+}
+.top-box{
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 32px 32px 0px 0px;
+    color: white;
+    background-color: #5A2E0C;
+}
+.bottom-box{
+    
+    border: 1px solid black;
+    border-radius: 0px 0px 32px 32px;
+        padding: 0px 40px 0px 40px;
+    color: #5A2E0C;
+}
+ul{
+    padding: 0px 0px 0px 17px;
+}
+.img{
+    width: 249px;
+    margin: auto;
+}
+p{
+    margin: 10px 0px 20px 0px;
+}
+h2{
+    color: green;
+    margin: 0px 0px 0px 0px;
+}

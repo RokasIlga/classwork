@@ -1,0 +1,43 @@
+.mainbox{
+    background-color: darkgrey;
+    height: 400px;
+    display: flex;
+    border: 1px solid black;
+}
+.box{
+    flex-direction: column;
+}
+.part1{
+ margin: auto;
+}
+.div1{
+    padding: 15px;
+}
+img.div1{
+    height: 150px;
+}
+.part2{
+    padding: 15px;
+}
+.part3{
+    padding: 15px;
+}
+.part4{
+    padding: 15px;
+}
+.p{
+    padding-left: 15px;
+}
+.sus {
+    display: flex;
+    flex-direction: row;
+}
+h3{
+    margin: 0px;
+}
+p{
+    margin: 0;
+}
+img{
+    height: 100px;
+}

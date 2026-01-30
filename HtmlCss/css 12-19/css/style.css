@@ -1,0 +1,99 @@
+.ornaments{
+    background-image: url(../img/Pause\ GIF\ image.gif);
+    background-size: cover ;
+    width: 1200px;
+    height: 1500px;
+    font-size: 0px;
+    color: white;
+}
+#sveikinimas1{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 100%;
+    position: absolute;
+    left: 500px;
+    top: 350px;
+}
+.sveikinimas2{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 100%;
+    position: absolute;
+    left: 670px;
+    top: 450px;
+}
+.sveikinimas3{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 100%;
+    position: absolute;
+    left: 425px;
+    top: 550px;
+}
+.sveikinimas4{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 100%;
+    position: absolute;
+    left: 725px;
+    top: 750px;
+}
+.sveikinimas5{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 100%;
+    position: absolute;
+    left: 320px;
+    top: 870px;
+}
+.sveikinimas6{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 100%;
+    position: absolute;
+    left: 800px;
+    top: 1000px;
+}
+.sveikinimas:hover{
+    transition: 0.7s;
+}
+.sveikinimas1:hover{
+    width: 100px;
+    height: 100px;
+    font-size: 20px;
+}
+#sveikinimas2:hover{
+    width: 100px;
+    height: 100px;
+    font-size: 20px;
+}
+.sveikinimas3:hover{
+    width: 100px;
+    height: 100px;
+    font-size: 20px;
+}
+.sveikinimas4:hover{
+    width: 100px;
+    height: 100px;
+    font-size: 20px;
+}
+.sveikinimas5:hover{
+    width: 100px;
+    height: 100px;
+    font-size: 20px;
+}
+.sveikinimas6:hover{
+    width: 100px;
+    height: 100px;
+    font-size: 20px;
+}
+p{
+    margin-top: 30px;
+    margin-left: 15px;
+}

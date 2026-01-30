@@ -1,0 +1,37 @@
+
+.welcome{
+    position: absolute;
+    top: 300px;
+    left: 300px;
+    background-image: url(/img/pngtree-background-with-painted-wall-paint-in-close-up-image_15647844.jpg);
+    width: 400px;
+    height: 175px;
+}
+.about{
+    position: absolute;
+    top: 675px;
+    left: 650px;
+    background-image: url(/img/pngtree-background-with-painted-wall-paint-in-close-up-image_15647844.jpg);
+    width: 400px;
+    height: 175px;
+}
+.img1{
+    position: absolute;
+    z-index: -1;
+    top: 175px;
+    left: 675px;
+    background-image: url(/img/OIP.webp);
+    background-size: cover;
+    width: 400px;
+    height: 400px;
+}
+.img2{
+    z-index: -1;
+    top: 575px;
+    left: 275px;
+    position: absolute;
+    background-image: url(/img/OIP.webp);
+    background-size: cover;
+    width: 400px;
+    height: 400px;
+}
